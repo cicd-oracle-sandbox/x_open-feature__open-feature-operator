@@ -1,0 +1,4 @@
+upstream: https://github.com/open-feature/open-feature-operator
+commit: 80bcfbae8475badb1574f17a4a3bfe1b3ef11088
+license: Apache-2.0
+Unmodified snapshot except that .github/workflows was emptied and .github/dependabot.yml was removed (so Dependabot does not open PRs in the sandbox).
